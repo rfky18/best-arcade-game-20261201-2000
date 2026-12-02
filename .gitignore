@@ -1,0 +1,13 @@
+out/
+kit/
+kit-extract/
+kit-cli/
+PREP-NOTE.md
+BUILD-NOTE.md
+LOCAL-JUDGE.md
+SUBMIT-STATUS.md
+prompt-user.txt
+playtest.json
+submission.json
+transcripts.tar.gz
+muse-usage-*.jsonl
